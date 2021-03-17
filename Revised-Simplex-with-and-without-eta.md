@@ -1,6 +1,6 @@
 Input format: 
 
-num_of_vars num_of_ineq <br>
+n m <br>
 function <br>
 A00 A01 A02 ... A0n <br>
 . <br>
